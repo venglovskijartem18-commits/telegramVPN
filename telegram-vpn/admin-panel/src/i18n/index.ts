@@ -1,0 +1,76 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+
+const resources = {
+  uk: {
+    translation: {
+      dashboard: 'Панель',
+      users: 'Користувачі',
+      servers: 'Сервери',
+      payments: 'Платежі',
+      support: 'Підтримка',
+      audit: 'Журнал',
+      promo: 'Промокоди',
+      login: 'Увійти',
+      email: 'Email',
+      password: 'Пароль',
+      logout: 'Вийти',
+      totalUsers: 'Користувачів',
+      activeSubs: 'Активних підписок',
+      revenue: 'Дохід',
+      onlineServers: 'Серверів онлайн',
+      devices: 'Пристроїв',
+      newToday: 'Нових сьогодні',
+      block: 'Заблокувати',
+      unblock: 'Розблокувати',
+      status: 'Статус',
+      actions: 'Дії',
+      addServer: 'Додати сервер',
+      name: 'Назва',
+      country: 'Країна',
+      city: 'Місто',
+      save: 'Зберегти',
+      cancel: 'Скасувати',
+    },
+  },
+  en: {
+    translation: {
+      dashboard: 'Dashboard',
+      users: 'Users',
+      servers: 'Servers',
+      payments: 'Payments',
+      support: 'Support',
+      audit: 'Audit Log',
+      promo: 'Promo Codes',
+      login: 'Login',
+      email: 'Email',
+      password: 'Password',
+      logout: 'Logout',
+      totalUsers: 'Total Users',
+      activeSubs: 'Active Subscriptions',
+      revenue: 'Revenue',
+      onlineServers: 'Online Servers',
+      devices: 'Devices',
+      newToday: 'New Today',
+      block: 'Block',
+      unblock: 'Unblock',
+      status: 'Status',
+      actions: 'Actions',
+      addServer: 'Add Server',
+      name: 'Name',
+      country: 'Country',
+      city: 'City',
+      save: 'Save',
+      cancel: 'Cancel',
+    },
+  },
+};
+
+i18n.use(initReactI18next).init({
+  resources,
+  lng: 'uk',
+  fallbackLng: 'uk',
+  interpolation: { escapeValue: false },
+});
+
+export default i18n;
